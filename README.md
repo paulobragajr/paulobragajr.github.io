@@ -1,26 +1,31 @@
 # Paulo Braga Junior — Personal Website & Portfolio
 
-Este repositório contém o código-fonte do meu site e portfólio profissional, hospedado publicamente via GitHub Pages em:
+Este repositório contém o código-fonte do meu site e portfólio profissional, publicado via GitHub Pages:
 
 👉 **[paulobragajr.github.io](https://paulobragajr.github.io)**
 
 ---
 
-### 📱 Sobre o Autor
-- **Engenheiro de Software Mobile** com mais de uma década de experiência no ecossistema tech.
-- Especialista no desenvolvimento nativo **Android (Kotlin)** e **iOS (Swift)**.
-- Atualmente atuando no **PicPay**, desenvolvendo soluções financeiras com arquiteturas modulares, foco em performance e alta confiabilidade transacional.
+### Sobre o Autor
+
+- **Software Engineer** com mais de uma década de experiência em desenvolvimento mobile e web.
+- Experiência com desenvolvimento nativo **Android (Kotlin)** e **iOS (Swift)**, além de frontend e soluções multiplataforma.
+- Trajetória em produtos digitais e serviços financeiros, incluindo experiências profissionais no **PicPay** e no **Banco Original**.
 
 ---
 
-### 🛠️ Tecnologias do Site
+### Tecnologias do Site
+
 - **HTML5 & Vanilla JavaScript**
-- **Tailwind CSS** (Design System responsivo & Dark Theme)
+- **Tailwind CSS** (interface responsiva e tema escuro)
 - **Lucide Icons**
-- **GitHub Pages** com deploy contínuo automático via branch main.
+- **GitHub Pages** para hospedagem.
+
+O conteúdo profissional é mantido em `data.json`, enquanto o `index.html` preserva uma cópia inicial dos dados para permitir a renderização mesmo quando o arquivo externo não estiver disponível.
 
 ---
 
-### 📬 Contato
+### Contato
+
 - **LinkedIn:** [linkedin.com/in/paulobragajunior](https://www.linkedin.com/in/paulobragajunior/)
-- **E-mail:** [junior.braga.dev@gmail.com](mailto:junior.braga.dev@gmail.com)
+- **E-mail:** [junior.braga.dev@gmail.com](mailto:junior.braga.dev)
